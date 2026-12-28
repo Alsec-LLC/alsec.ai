@@ -5,6 +5,7 @@
   --alsec-grey: #5A6B74;       /* secondary text */
   --alsec-white: #FFFFFF;      /* background */
   --alsec-font: Inter, sans-serif;
+  color-scheme: light only;
 }
 
 body {
@@ -74,11 +75,6 @@ h1 {
   text-wrap: balance;
 }
 
-h1 span {
-  display: block;
-  color: var(--alsec-teal);
-}
-
 .sections {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -105,6 +101,8 @@ p {
   line-height: 1.55;
   color: var(--alsec-grey);
 }
+
+p a { color: var(--alsec-navy); text-decoration-color: var(--alsec-teal); text-underline-offset: 4px; }
 
 .lead {
   font-weight: 600;
