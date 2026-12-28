@@ -1,6 +1,6 @@
 # alsec.ai
 
-One-page site for Alsec.ai, a data and AI studio. Plain HTML and CSS with no build step, served by GitHub Pages at https://alsec.ai.
+One-page site for Alsec, a data and AI studio. Plain HTML and CSS with no build step, served by GitHub Pages at https://alsec.ai.
 
 To preview it, open `index.html` in a browser.
 
@@ -20,7 +20,7 @@ Defined as CSS variables in `css/styles.css`. Use only the variables in the page
 
 Inter only, from Google Fonts (SIL Open Font License).
 
-- Weight 600, letter spacing -0.035em: the name "Alsec.ai" and the headline
+- Weight 600, letter spacing -0.035em: the name "Alsec" and the headline
 - Weight 600, normal spacing: subheads
 - Weight 400: body text
 
