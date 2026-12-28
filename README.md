@@ -12,7 +12,7 @@ Defined as CSS variables in `css/styles.css`. Use only the variables in the page
 |---|---|---|
 | `--alsec-navy` | `#12303F` | Text, headings, logo tile |
 | `--alsec-light-blue` | `#7CC4D8` | Logo bar and links on navy only, never on white |
-| `--alsec-teal` | `#3B8CA6` | Logo bar and large headline text on white, not body text |
+| `--alsec-teal` | `#3B8CA6` | Logo bar and link underlines on white, not text |
 | `--alsec-grey` | `#5A6B74` | Secondary text |
 | `--alsec-white` | `#FFFFFF` | Background |
 

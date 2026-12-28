@@ -1,7 +1,7 @@
 :root {
   --alsec-navy: #12303F;       /* text, headings, logo tile */
   --alsec-light-blue: #7CC4D8; /* logo bar and links on navy only, never on white */
-  --alsec-teal: #3B8CA6;       /* logo bar and large headline text on white, not for body text */
+  --alsec-teal: #3B8CA6;       /* logo bar and link underlines on white, not for text */
   --alsec-grey: #5A6B74;       /* secondary text */
   --alsec-white: #FFFFFF;      /* background */
   --alsec-font: Inter, sans-serif;
